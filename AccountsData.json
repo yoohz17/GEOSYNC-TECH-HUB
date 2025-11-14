@@ -1,0 +1,315 @@
+{
+    "AKOSHIYO": {
+        "id": 1,
+        "password": "b'$2b$12$r7qrCQo4J09ZerFJLJxE.evF80mRpv1B0NFxQEtstWWkXfHPi6jvK'",
+        "credits": 82.6,
+        "points": 0,
+        "enabled": true,
+        "last": "2025-11-13 20:42:31.902033",
+        "total": 0,
+        "card": "1189346117",
+        "attendant": 0
+    },
+    "ALVINBASCO": {
+        "id": 2,
+        "password": "b'$2b$12$3fpbs1F8j.vNpumu16nBneCvDfFQbMSNhD.qCsDTtMAweAvRiY7xG'",
+        "credits": 0.0,
+        "points": 1.6666666666666665,
+        "enabled": true,
+        "last": "2025-11-07 13:06:37.303772",
+        "total": 15
+    },
+    "MARKIECURA": {
+        "id": 3,
+        "password": "b'$2b$12$a4g9QUXs6JkBDO3APJNI1u7GmGu1vFzWTmiMNvigpI/h5m9xt3EJ2'",
+        "credits": 3.3966666666666665,
+        "points": 22.750000000000007,
+        "enabled": true,
+        "last": "2025-11-14 08:27:59.206012",
+        "total": 254,
+        "attendant": 0,
+        "card": "1226228997"
+    },
+    "DOSIZZ": {
+        "id": 4,
+        "password": "b'$2b$12$D0V2HKGjSD2/PoFP.nnaUOZEHfEWUSw/pCVugAIp9Si8LO77Vojli'",
+        "credits": 0.0,
+        "points": 1.1666666666666667,
+        "enabled": true,
+        "last": "2025-11-06 18:25:28.218939",
+        "total": 9
+    },
+    "AYLADIAZ": {
+        "id": 5,
+        "password": "b'$2b$12$gQQUGd4K0I6mUFXyMvmxFOrT63FwrPIaQ71wEfFj/iKf.esqi19rq'",
+        "credits": 1.1966666666666668,
+        "points": 1.6666666666666667,
+        "enabled": true,
+        "last": "2025-11-10 17:27:54.819010",
+        "total": 15
+    },
+    "JOBERT23": {
+        "id": 7,
+        "password": "b'$2b$12$W34.ZOS8v9sQmQWRPEwR7ewf9t/TrJdZhBcLhb3i6.cnAvig05SVa'",
+        "credits": 0.0,
+        "points": 0.8333333333333334,
+        "enabled": true,
+        "last": "2025-11-06 18:40:22.118768",
+        "total": 5
+    },
+    "DAVENPINEDA": {
+        "id": 8,
+        "password": "b'$2b$12$n9wL6p1eJUP/SLd2hCCn7.PaniR23BQ6WX8JhImMv0shMehEJviMy'",
+        "credits": 0.0,
+        "points": 8.750000000000002,
+        "enabled": true,
+        "last": "2025-11-13 17:13:39.540256",
+        "total": 95,
+        "attendant": 0,
+        "card": "1190300453"
+    },
+    "YOH_PEEJAY28": {
+        "id": 9,
+        "password": "b'$2b$12$gDU3PiPeK3Hyzaluu1cTDuoKPu6E.VxNW9nE3yle6LZxg/8u.M5FG'",
+        "credits": 9.996666666666666,
+        "points": 4.583333333333333,
+        "enabled": true,
+        "last": "2025-11-11 14:21:58.297668",
+        "total": 50,
+        "attendant": 0,
+        "card": "1190707125"
+    },
+    "IVAN10": {
+        "id": 10,
+        "password": "b'$2b$12$GFZwX/mJAu1VdMrmmgyqi.Gne3.gZwkJG4CSMVzMIIASSfu9sapBa'",
+        "credits": 8.330555555555556,
+        "points": 3.5833333333333335,
+        "enabled": true,
+        "last": "2025-11-11 20:14:08.790244",
+        "total": 33
+    },
+    "ZEKIEE": {
+        "id": 11,
+        "password": "b'$2b$12$29nzRwrXjbC33gqVyumP7es9izavuqt6YYXf.uT2OypujYZLdZkFO'",
+        "credits": 1.9966666666666666,
+        "points": 1.0833333333333335,
+        "enabled": true,
+        "last": "2025-11-11 14:27:47.128858",
+        "total": 13
+    },
+    "JHONMARK_1234": {
+        "id": 12,
+        "password": "b'$2b$12$MRLEbg4dC/iilHaXk8b8x.QbybcIGjx2m7nt7InM1hvvh774RbZTq'",
+        "credits": 0.2,
+        "points": 0.8333333333333333,
+        "enabled": true,
+        "last": "2025-11-07 16:31:16.887871",
+        "total": 10
+    },
+    "TORRES": {
+        "id": 13,
+        "password": "b'$2b$12$MWQyBZ4igdnQ/t36utRrD.uu.ahYCbUsjvyjH/fG2dbk3rgPm4/Ae'",
+        "credits": 1.7966666666666666,
+        "points": 2.333333333333333,
+        "enabled": true,
+        "last": "2025-11-07 17:49:55.872635",
+        "total": 21
+    },
+    "JAMES_NGA_PALA": {
+        "id": 14,
+        "password": "b'$2b$12$SX.0QEnemISZ6WJgc7Og1u4lQw8nJFbC5m2qbZ1leX2qa/HRruKSS'",
+        "credits": 2.3966666666666665,
+        "points": 3.1666666666666674,
+        "enabled": true,
+        "last": "2025-11-07 19:07:17.225819",
+        "total": 38
+    },
+    "DOSDAYRIT": {
+        "id": 15,
+        "password": "b'$2b$12$E9pXsZr67YHkLjsALctWQeGgW5FyF6kcq5jE9MeEokvljyBc78tqC'",
+        "credits": 1.0,
+        "points": 0.5,
+        "enabled": true,
+        "last": "2025-11-07 18:15:15.694752",
+        "total": 6
+    },
+    "YOH_MJB": {
+        "id": 16,
+        "password": "b'$2b$12$JFh1qy0p28WMzKn76LhEnuC4S6Pyuf.oQaJZcWpLHHl0HRVc9GOxO'",
+        "credits": 0.0,
+        "points": 2.0833333333333335,
+        "enabled": true,
+        "last": "2025-11-11 14:25:22.614909",
+        "total": 25
+    },
+    "YOH_TIBU": {
+        "id": 18,
+        "password": "b'$2b$12$DyOnD2YJPtDyMABX9L23PO6a7dTvuBEq.cjWfl2hdLdqtaPQB7TN2'",
+        "credits": 0.0,
+        "points": 1.6666666666666667,
+        "enabled": true,
+        "last": "2025-11-13 17:38:27.470840",
+        "total": 20
+    },
+    "DANIELSANTOS": {
+        "id": 19,
+        "password": "b'$2b$12$IHMD0ig6eU2D7OaHQipxM.YMryCfQS1jQZhB8mRfQHFy55Zaekuw6'",
+        "credits": 0.0,
+        "points": 4.166666666666668,
+        "enabled": true,
+        "last": "2025-11-13 16:38:57.503525",
+        "total": 37
+    },
+    "DOSPOGI": {
+        "id": 20,
+        "password": "b'$2b$12$7Mi3CR3mA4BOSvnWoGaG.uXyWsLwm7v/fcf630wvlRJEorXyf42gm'",
+        "credits": 18.796666666666667,
+        "points": 10.500000000000002,
+        "enabled": true,
+        "last": "2025-11-13 16:38:49.529717",
+        "total": 122,
+        "attendant": 0,
+        "card": "225572917"
+    },
+    "MARK_TZ": {
+        "id": 21,
+        "password": "b'$2b$12$O5.V4gScgniQ82MDaX73hOufNGQ0vT.a/wONIvXJt9KhKyyu/G7wi'",
+        "credits": 3.5966666666666667,
+        "points": 2.083333333333333,
+        "enabled": true,
+        "last": "2025-11-08 12:20:41.751444",
+        "total": 25
+    },
+    "SANTINO": {
+        "id": 22,
+        "password": "b'$2b$12$3JitTG/y2QpiIGWG1OVd7.XScSHe155dq6Hz.HnQ/uqSykp4s9Fku'",
+        "credits": 0.0,
+        "points": 0.8333333333333334,
+        "enabled": true,
+        "last": "2025-11-12 18:21:38.476664",
+        "total": 10
+    },
+    "PAOLO123": {
+        "id": 23,
+        "password": "b'$2b$12$Vvf6ie2VIQscFMGQQqGCXeTJRa7yDsnvAVPLmgRga.pqCQYFRxSV6'",
+        "credits": 0.6,
+        "points": 0.4166666666666667,
+        "enabled": true,
+        "last": "2025-11-08 09:41:09.332496",
+        "total": 5
+    },
+    "DENVER": {
+        "id": 24,
+        "password": "b'$2b$12$zN9pYF1Bo6HJrd8pkq5/9e0Xg.Nh9J/Z6PbPeRBqSmYsGulUDdhNy'",
+        "credits": 16.0,
+        "points": 8.416666666666666,
+        "enabled": true,
+        "last": "2025-11-13 16:38:26.611452",
+        "total": 95.0,
+        "attendant": 0,
+        "card": "1226376821"
+    },
+    "LANCE12345": {
+        "id": 25,
+        "password": "b'$2b$12$UonxT6rFNP1RlPaD7/L6BeXJ/J7dw3YtPASy7LLvVNiZHqCNL72eC'",
+        "credits": 0.0,
+        "points": 1.0,
+        "enabled": true,
+        "last": "2025-11-08 11:33:55.240542",
+        "total": 6
+    },
+    "JEMCEL": {
+        "id": 26,
+        "password": "b'$2b$12$jviG8g.XPA3.WtxidVIKc.aC46bnS7CCklZI48wROSW0vTNC1I1VW'",
+        "credits": 0.0,
+        "points": 0.8333333333333334,
+        "enabled": true,
+        "last": "2025-11-09 09:21:09.449525",
+        "total": 5
+    },
+    "BERNALYN": {
+        "id": 27,
+        "password": "b'$2b$12$8Wtn/q8IQ6qKIfnZ5pg.yemgMPtqO0/W4qOX8cGcb2BsaSRJfEe4i'",
+        "credits": 3.796666666666667,
+        "points": 0.3333333333333333,
+        "enabled": true,
+        "last": "2025-11-09 09:49:58.593911",
+        "total": 0
+    },
+    "LANCESANTOS": {
+        "id": 28,
+        "password": "b'$2b$12$73H9svBJ06ff.65LtKsQLeW.KsvIAumw6rhAJsNCKXqN9mJtCEcIO'",
+        "credits": 14.6,
+        "points": 4.5,
+        "enabled": true,
+        "last": "2025-11-13 18:27:00.605140",
+        "total": 28
+    },
+    "REIGNE123": {
+        "id": 29,
+        "password": "b'$2b$12$Sbg4EqBwteK3a8zmYgcbluqS3dBpOq9IT5CYCkUS0P1S6E9.lo8Ve'",
+        "credits": 0.5966666666666667,
+        "points": 0.4166666666666667,
+        "enabled": true,
+        "last": "2025-11-09 14:39:25.715887",
+        "total": 5
+    },
+    "XXJUN21": {
+        "id": 30,
+        "password": "b'$2b$12$t4Lcxcezx244UFcSNbtce../AL5zq.M8Sw3jxvL7l6u6iWjIaeRuS'",
+        "credits": 3.3966666666666665,
+        "points": 0.8333333333333334,
+        "enabled": true,
+        "last": "2025-11-09 14:57:14.073670",
+        "total": 5
+    },
+    "JUNJUN": {
+        "id": 31,
+        "password": "b'$2b$12$gzyhTShW7r53MKlUKSwZCeRDQbbulrjLZ3w5UQlLcaJPHYskZxiKu'",
+        "credits": 4.996666666666667,
+        "points": 5.583333333333331,
+        "enabled": true,
+        "last": "2025-11-13 20:13:26.044311",
+        "total": 64,
+        "attendant": 0,
+        "card": "1190878421"
+    },
+    "JAYSONBASCO": {
+        "id": 32,
+        "password": "b'$2b$12$lV7f8yFPO1vXNVyG.1oSsO0gMtOQLBimb2O8R5Qr/i9ya/DffdaM6'",
+        "credits": 6.196666666666666,
+        "points": 5.0,
+        "enabled": true,
+        "last": "2025-11-13 20:13:07.108414",
+        "total": 60,
+        "attendant": 0,
+        "card": "1188287333"
+    },
+    "YOH_IVAN": {
+        "id": 33,
+        "password": "b'$2b$12$OWNCsUf9Vy20DSN2nTEiD.CXOlbxaev9NHuwdQztmNn7ec7KdDoC2'",
+        "credits": 0.4,
+        "points": 2.25,
+        "enabled": true,
+        "last": "2025-11-11 20:48:01.880297",
+        "total": 12
+    },
+    "ARMARY_254": {
+        "id": 34,
+        "password": "b'$2b$12$7qLg2vA/NjR0YfGKRCrvUuxAovAoy7UkHXUDaP3VB4F/8cKYkrixm'",
+        "credits": 0.0,
+        "points": 1.0,
+        "enabled": true,
+        "last": "2025-11-12 17:33:21.353018",
+        "total": 12
+    },
+    "ANALIZAJOY": {
+        "id": 35,
+        "password": "b'$2b$12$mYklXrJ0e8bYZ7DEjH0Bi.ehIurnlyFtynfKMthrzlfclydZA2186'",
+        "credits": 0.0,
+        "points": 0.16666666666666666,
+        "enabled": true,
+        "last": "2025-11-13 17:11:42.929580",
+        "total": 2
+    }
+}
